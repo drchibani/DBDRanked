@@ -1997,7 +1997,11 @@
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [],
+			"SurvivorIndvPerkBans": [
+				"36",
+				"38",
+				"80"
+			],
 			"SurvivorComboPerkBans": [
 				[
 					"71",
