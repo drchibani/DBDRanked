@@ -1,6 +1,6 @@
 {
 	"Name": "DBDRanked 4v4",
-	"Version": 1793666586,
+	"Version": 1795937992,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -56,6 +56,7 @@
 				"64",
 				"66",
 				"67",
+				"68",
 				"70",
 				"269",
 				"74",
@@ -94,8 +95,7 @@
 				"304",
 				"128",
 				"254",
-				"130",
-				"68"
+				"130"
 			],
 			"KillerIndvPerkBans": [
 				"131",
@@ -106,6 +106,7 @@
 				"137",
 				"138",
 				"139",
+				"140",
 				"141",
 				"315",
 				"147",
@@ -120,6 +121,7 @@
 				"163",
 				"165",
 				"244",
+				"321",
 				"168",
 				"169",
 				"282",
@@ -145,11 +147,14 @@
 				"265",
 				"187",
 				"190",
+				"322",
 				"194",
 				"256",
+				"323",
 				"195",
 				"197",
 				"198",
+				"199",
 				"201",
 				"203",
 				"271",
@@ -171,6 +176,7 @@
 				"225",
 				"227",
 				"228",
+				"231",
 				"232",
 				"235",
 				"238",
@@ -195,7 +201,8 @@
 				"132",
 				"170",
 				"317",
-				"151"
+				"151",
+				"219"
 			],
 			"SurvivorComboPerkBans": [],
 			"KillerComboPerkBans": []
@@ -225,7 +232,8 @@
 			"KillerIndvPerkBans": [
 				"170",
 				"181",
-				"317"
+				"317",
+				"219"
 			],
 			"SurvivorComboPerkBans": [
 				[
@@ -235,8 +243,12 @@
 			],
 			"KillerComboPerkBans": [
 				[
-					"160",
-					"210"
+					"210",
+					"220"
+				],
+				[
+					"220",
+					"250"
 				]
 			]
 		},
@@ -274,6 +286,7 @@
 				"109",
 				"253",
 				"121",
+				"326",
 				"127",
 				"36"
 			],
@@ -324,6 +337,7 @@
 				"112",
 				"253",
 				"121",
+				"326",
 				"127",
 				"36"
 			],
@@ -379,6 +393,7 @@
 				"112",
 				"253",
 				"121",
+				"326",
 				"127",
 				"36"
 			],
@@ -406,6 +421,7 @@
 				"300",
 				"8",
 				"258",
+				"324",
 				"9",
 				"104",
 				"10",
@@ -530,6 +546,7 @@
 				"92",
 				"102",
 				"103",
+				"325",
 				"275",
 				"105",
 				"106",
@@ -556,6 +573,7 @@
 				"121",
 				"122",
 				"123",
+				"326",
 				"124",
 				"126",
 				"304",
@@ -829,7 +847,8 @@
 			"KillerIndvPerkBans": [
 				"181",
 				"184",
-				"220"
+				"220",
+				"250"
 			],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
@@ -2124,7 +2143,8 @@
 				"142",
 				"181",
 				"189",
-				"220"
+				"220",
+				"250"
 			],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
@@ -3914,6 +3934,83 @@
 			},
 			"SurvivorOfferings": [],
 			"KillerOfferings": []
+		},
+		{
+			"Name": "The Terrifier",
+			"KillerNotes": "",
+			"IsDisabled": false,
+			"Map": [
+				"54"
+			],
+			"BalanceTiers": [
+				0,
+				3
+			],
+			"SurvivorBalanceTiers": [
+				0,
+				3,
+				7
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [
+				889,
+				892,
+				895
+			],
+			"ItemWhitelist": [
+				0,
+				5,
+				28
+			],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": [
+						1,
+						2,
+						3,
+						4
+					]
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": [
+						1,
+						2
+					]
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [
+				2,
+				5
+			],
+			"KillerOfferings": [
+				0,
+				1,
+				5
+			]
 		}
 	]
 }
