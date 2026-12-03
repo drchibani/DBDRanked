@@ -1,6 +1,6 @@
 {
 	"Name": "DBDRanked Haunted Championship",
-	"Version": 1793157090,
+	"Version": 1796287686,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -115,6 +115,7 @@
 				"163",
 				"165",
 				"244",
+				"321",
 				"168",
 				"169",
 				"171",
@@ -140,6 +141,7 @@
 				"190",
 				"194",
 				"256",
+				"323",
 				"195",
 				"197",
 				"198",
@@ -220,7 +222,8 @@
 				"132",
 				"170",
 				"181",
-				"317"
+				"317",
+				"219"
 			],
 			"SurvivorComboPerkBans": [
 				[
@@ -232,6 +235,10 @@
 				[
 					"160",
 					"210"
+				],
+				[
+					"160",
+					"250"
 				]
 			]
 		},
@@ -414,6 +421,7 @@
 				"300",
 				"8",
 				"258",
+				"324",
 				"9",
 				"104",
 				"10",
@@ -538,6 +546,7 @@
 				"92",
 				"102",
 				"103",
+				"325",
 				"275",
 				"105",
 				"106",
@@ -564,6 +573,7 @@
 				"121",
 				"122",
 				"123",
+				"326",
 				"124",
 				"126",
 				"304",
@@ -1165,7 +1175,8 @@
 			"KillerIndvPerkBans": [
 				"132",
 				"181",
-				"317"
+				"317",
+				"219"
 			],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
@@ -4008,6 +4019,57 @@
 		},
 		{
 			"Name": "The Judgment",
+			"KillerNotes": "",
+			"IsDisabled": true,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Terrifier",
 			"KillerNotes": "",
 			"IsDisabled": true,
 			"Map": [
